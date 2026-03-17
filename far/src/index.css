@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+body {
+     background: linear-gradient(145deg, #000223 0%, #1a1a40 40%, #2e2e5e 70%, #4b4b7d 100%);
+     background-repeat: no-repeat;
+     background-attachment: fixed;
+     background-size: cover;
+}
+
+
+
+/* Hide scrollbar for all browsers */
+.scrollbar-hidden::-webkit-scrollbar {
+     display: none;
+}
+
+.scrollbar-hidden {
+     -ms-overflow-style: none;
+     /* IE and Edge */
+     scrollbar-width: none;
+     /* Firefox */
+}
